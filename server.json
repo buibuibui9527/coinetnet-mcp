@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.buibuibui9527/coinetnet-mcp",
+  "title": "CoinEtnet — Live Crypto Funding, Carry & 104 Regional FX MCP",
+  "description": "Zero-key Hyperliquid funding extremes, carry scanner, 104 regional crypto FX & DeFi hack wire.",
+  "version": "2.12.0",
+  "websiteUrl": "https://coinetnet.lushha21.workers.dev/",
+  "repository": {
+    "url": "https://github.com/buibuibui9527/coinetnet-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://coinetnet.lushha21.workers.dev/mcp"
+    }
+  ]
+}
